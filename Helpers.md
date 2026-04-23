@@ -1,1 +1,1 @@
-TODO.
+[`get_locale_name()`](get-locale-name)
