@@ -6,6 +6,6 @@ The following example shows a hint component used alongside a [Label](Label) and
 
 ```blade
 <x-hearth-label for="bio" :value="__('Biography')" />
-<x-hearth-textarea name="bio" :value="old('bio', '')" hinted />
+<x-hearth-textarea name="bio" :value="old('bio', $user->bio ?? false)" hinted />
 <x-hearth-hint for="bio">{{ __('Please enter a short biography for yourself which will be displayed on your profile page.') }}</x-hearth-hint>
 ```

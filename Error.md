@@ -7,7 +7,7 @@ The following example shows an input for a user's name which has validation erro
 ```blade
 <div class="field @error('fullname', 'updateProfileInformation') field--error @enderror">
   <x-hearth-label for="fullname" :value="__('Full Name')" />
-  <input name="fullname" required :checked="old('fullname', $user->fullname ?? '')" bag="updateProfileInformation" />
+  <x-hearth-input name="fullname" required :value="old('fullname', $user->fullname ?? '')" bag="updateProfileInformation" />
   <x-hearth-error for="fullname" bag="updateProfileInformation" />
 </div>
 ```

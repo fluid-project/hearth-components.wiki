@@ -7,7 +7,7 @@ The following example shows an input for a user's name which has validation erro
 ```blade
 <div class="field @error('fullname', 'updateProfileInformation') field--error @enderror">
   <x-hearth-label for="fullname" :value="__('Full Name')" />
-  <input name="fullname" required :checked="old('fullname', $user->fullname ?? '')" bag="updateProfileInformation" />
+  <x-hearth-input name="fullname" required :value="old('fullname', $user->fullname ?? '')" bag="updateProfileInformation" />
   <x-hearth-error for="fullname" bag="updateProfileInformation" />
 </div>
 ```
@@ -17,7 +17,7 @@ The following example shows an input for a user's title which is linked to a [Hi
 ```blade
 <div class="field @error('title', 'updateProfileInformation') field--error @enderror">
   <x-hearth-label for="title" :value="__('Title')" />
-  <input name="title" required hinted :checked="old('title', $user->title ?? '')" bag="updateProfileInformation" />
+  <x-hearth-input name="title" required hinted :value="old('title', $user->title ?? '')" bag="updateProfileInformation" />
   <x-hearth-hint for="title">{{ __('Your job title, e.g. Product Designer, Senior Developer.') }}</x-hearth-hint>
 </div>
 ```
